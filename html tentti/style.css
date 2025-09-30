@@ -1,0 +1,53 @@
+h1 {
+    text-align: center;
+  }
+  h2 {
+    text-align: center;
+  }
+  p {
+    text-align: center;
+  }
+  h3 {
+    text-align: center;
+  }
+  h3 {
+    font-size: 26px;
+  }
+  p {
+    font-size: 29px;
+  }
+  h4 {
+    text-align: center;
+  }
+  h4 {
+    font-size: 32px;
+  }
+  h5 {
+    font-size: 29px;
+  }
+  h5 {
+    text-align: center;
+  }
+  p {
+    background-color: #333;
+
+  }
+  p {
+    color:white;
+  
+
+  }
+  h2 {
+    background-color: #ffe0cc;
+
+  }
+  h3{
+background-color: #cce0ff;
+  }
+h4{
+    background-color: #d6f5d6;
+
+}
+h5{
+    background-color: #707e70;
+}
